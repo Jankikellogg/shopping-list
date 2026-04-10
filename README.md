@@ -1,3 +1,4 @@
 Milk
 Egg
 Bread
+Strawberry
